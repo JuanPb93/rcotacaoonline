@@ -303,7 +303,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -314,7 +314,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -325,7 +325,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -336,7 +336,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -386,7 +386,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -414,7 +414,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -442,7 +442,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -453,7 +453,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -492,7 +492,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -503,7 +503,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -531,7 +531,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -542,7 +542,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -553,7 +553,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -564,7 +564,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -614,7 +614,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -625,7 +625,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -664,7 +664,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -675,7 +675,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -686,7 +686,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -736,7 +736,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -747,7 +747,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -764,7 +764,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -775,7 +775,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -786,7 +786,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -797,7 +797,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -858,7 +858,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -869,7 +869,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -908,7 +908,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -919,7 +919,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -958,7 +958,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -969,7 +969,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -980,7 +980,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -991,7 +991,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1041,7 +1041,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1069,7 +1069,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1080,7 +1080,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -1091,7 +1091,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1130,7 +1130,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1141,7 +1141,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -1169,7 +1169,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -1180,7 +1180,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1219,7 +1219,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1280,7 +1280,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico",
           "codigo": "473305153",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO",
+          "nome": "UNIMULTI BÁSICO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -1291,7 +1291,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial",
           "codigo": "473301151",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL",
+          "nome": "UNIMULTI ESPECIAL",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",
@@ -1302,7 +1302,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-basico-copart",
           "codigo": "473308158",
-          "nome": "UNIMULTI EMPRESARIAL BÁSICO COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI BÁSICO COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Estadual",
@@ -1313,7 +1313,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "um-especial-copart",
           "codigo": "473302159",
-          "nome": "UNIMULTI EMPRESARIAL ESPECIAL COM COPARTICIPAÇÃO",
+          "nome": "UNIMULTI ESPECIAL COM COPARTICIPAÇÃO",
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Estadual",

@@ -1369,3 +1369,22 @@ window.RESOLVE_DADOS = {
     }
   ]
 };
+
+/* v1.4 — Exibição informativa da coparticipação por contrato.
+   Percentuais não afetam mensalidades nem outras regras de cálculo. */
+window.RESOLVE_DADOS.percentuaisCoparticipacao = Object.freeze({
+  '4903-A': 10, // SINSEP ATIVO
+  '4903-I': 10, // SINSEP INATIVO
+  '5361': 10,   // ACIP UNIMED
+  '5621': 30,   // CDL
+  '4709': 10,   // CRF
+  '4709-E': 10, // CRF ENCAIXE
+  '4691': 30    // ASSIFPI UNIMED
+});
+window.RESOLVE_DADOS.formatarCoparticipacao = (contrato, plano) => {
+  if (!plano) return '—';
+  if (plano.coparticipacao === null) return 'A cadastrar';
+  if (plano.coparticipacao !== true) return 'Não possui';
+  const percentual = window.RESOLVE_DADOS.percentuaisCoparticipacao[contrato?.id];
+  return percentual ? `Possui ${percentual}%` : 'Possui';
+};

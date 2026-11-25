@@ -118,7 +118,7 @@
     el.infoPrestadora.textContent=q.plano?.prestadora||'—';
     el.infoAcomodacao.textContent=q.plano?.acomodacao||'A cadastrar';
     el.infoAbrangencia.textContent=q.plano?.abrangencia||'A cadastrar';
-    el.infoCoparticipacao.textContent=q.plano ? (q.plano.coparticipacao===null?'A cadastrar':q.plano.coparticipacao?'Possui':'Não possui') : '—';
+    el.infoCoparticipacao.textContent=dados.formatarCoparticipacao(q.contrato, q.plano);
     el.infoMensalidade.textContent=q.preco===null ? (q.plano && q.faixa ? 'Sem valor cadastrado' : 'A definir') : money(q.preco);
     el.plano.title = q.plano?.restricaoMovimentacaoOrigem ? 'Na R-Proposta, este plano depende da movimentação: RN ou inclusão de dependente.' : ''; 
     el.ageResult.textContent=q.faixa ? `Idade: ${q.idade} ano${q.idade===1?'':'s'} · Faixa etária: ${q.faixa.texto.toLowerCase()}` : 'Informe uma idade ou data de nascimento válida para identificar a faixa etária.';
@@ -184,7 +184,7 @@
     texto('DETALHES DO PLANO',79,933,30,T.ink,'bold');
     linhaDetalhe(957,'Acomodação',q.plano?.acomodacao);
     linhaDetalhe(1065,'Abrangência',q.plano?.abrangencia);
-    linhaDetalhe(1173,'Coparticipação',q.plano?.coparticipacao===null?'A confirmar':q.plano?.coparticipacao?'Possui':'Não possui');
+    linhaDetalhe(1173,'Coparticipação',dados.formatarCoparticipacao(q.contrato, q.plano));
 
     cartao(77,1290,1046,65,11,T.lime);
     texto(q.plano?.demonstrativo?'COTAÇÃO DEMONSTRATIVA':'OFERTA POR TEMPO LIMITADO',600,1333,26,T.ink,'bold',980,'center');

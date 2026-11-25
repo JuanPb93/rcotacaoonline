@@ -130,7 +130,7 @@
     fields.prestadora.textContent=q.plan?.prestadora||'—';
     fields.acomodacao.textContent=q.plan?.acomodacao||'—';
     fields.abrangencia.textContent=q.plan?.abrangencia||'—';
-    fields.coparticipacao.textContent=q.plan?(q.plan.coparticipacao?'Possui':'Não possui'):'—';
+    fields.coparticipacao.textContent=dados.formatarCoparticipacao(q.contract, q.plan);
     fields.total.textContent=q.total===null?'A definir':fmt(q.total);
     fields.sellerPanel.classList.toggle('hidden',!q.seller);
     fields.whatsRow.classList.toggle('hidden',!q.seller?.whatsapp);
@@ -201,7 +201,7 @@
     [
       ['ACOMODAÇÃO',q.plan?.acomodacao||'A definir'],
       ['ABRANGÊNCIA',q.plan?.abrangencia||'A definir'],
-      ['COPARTICIPAÇÃO',q.plan?(q.plan.coparticipacao?'Possui':'Não possui'):'A definir']
+      ['COPARTICIPAÇÃO',dados.formatarCoparticipacao(q.contract, q.plan)]
     ].forEach(([label,value],i)=>{
       const x=77+i*(cardW+gap);
       card(x,yInfo,cardW,infoH,16);

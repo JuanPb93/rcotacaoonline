@@ -1,4 +1,4 @@
-# Resolve Saúde — Gerador de Cotações v1.3
+# Resolve Saúde — Gerador de Cotações v1.4
 
 Este projeto tem **duas janelas de cotação**: **Individual** (preservada da v1.4.1) e **Familiar** (nova).
 
@@ -15,7 +15,7 @@ Este projeto tem **duas janelas de cotação**: **Individual** (preservada da v1
 - Preencha nome e **data de nascimento OU idade** para cada beneficiário. Os nomes são convertidos para maiúsculas sem retirar acentos ou `Ç`.
 - A cotação familiar começa com **dois beneficiários**; é possível adicionar e remover (mínimo dois, máximo 30).
 - Cada mensalidade é procurada em `tabelas_precos.js` por **contrato + plano + faixa etária**. O total é a soma das mensalidades da família. Os valores foram extraídos da coluna **COBRANÇA REAJUSTADA** da aba **BASE**, não sofrerão novo reajuste no sistema.
-- As informações de **acomodação, abrangência e coparticipação** vêm do catálogo do plano.
+- As informações de **acomodação, abrangência e coparticipação** vêm do catálogo do plano. Na v1.4, para planos com coparticipação, o campo **Coparticipação** mostra o percentual conforme contrato: SINSEP ATIVO/INATIVO (10%), ACIP UNIMED (10%), CDL (30%), CRF e CRF ENCAIXE (10%) e ASSIFPI UNIMED (30%). Nos demais contratos, a indicação continua apenas “Possui” ou “Não possui”. A mudança é de exibição e não altera os valores de venda.
 - Se qualquer nome, idade, contato obrigatório ou mensalidade estiver faltando, **Baixar** e **Compartilhar** ficam indisponíveis.
 - A cotação final **não exibe o contrato**. O cabeçalho e o rodapé têm o mesmo estilo visual da cotação individual, inclusive data de emissão e contatos do vendedor. A área de características do plano substitui o antigo bloco `CLIENTE` do modelo familiar.
 - PNG com **1200 pixels de largura** e altura variável conforme a quantidade de pessoas; o site se adapta a celulares, tablets e computadores.

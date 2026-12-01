@@ -1381,7 +1381,10 @@ window.RESOLVE_DADOS.percentuaisCoparticipacao = Object.freeze({
   '5621': 30,   // CDL
   '4709': 10,   // CRF
   '4709-E': 10, // CRF ENCAIXE
-  '4691': 30    // ASSIFPI UNIMED
+  '4691': 30,   // ASSIFPI UNIMED
+  '5392': 30,   // SENATEPI
+  '4599': 30,   // SINDEPOL
+  '4690': 30    // SINTUFPI (inclui os planos UNIPE CO e demais planos com coparticipacao)
 });
 window.RESOLVE_DADOS.formatarCoparticipacao = (contrato, plano) => {
   if (!plano) return '—';

@@ -52,7 +52,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "diamante",
           "codigo": "489024218",
-          "nome": "DIAMANTE COLETIVO POR ADESÃO",
+          "nome": "DIAMANTE",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Grupo de Municípios",
@@ -63,7 +63,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "prata",
           "codigo": "488843210",
-          "nome": "PRATA COLETIVO POR ADESÃO",
+          "nome": "PRATA",
           "prestadora": "INTERMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Grupo de Municípios",
@@ -80,7 +80,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "diamante",
           "codigo": "489024218",
-          "nome": "DIAMANTE COLETIVO POR ADESÃO",
+          "nome": "DIAMANTE",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Grupo de Municípios",
@@ -91,7 +91,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "prata",
           "codigo": "488843210",
-          "nome": "PRATA COLETIVO POR ADESÃO",
+          "nome": "PRATA",
           "prestadora": "INTERMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Grupo de Municípios",
@@ -108,7 +108,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "pleno-i",
           "codigo": "456330071",
-          "nome": "PLENO I",
+          "nome": "ATENDEMED PLENO I",
           "prestadora": "INTERMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Municipal",
@@ -119,7 +119,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "pleno-ii",
           "codigo": "456331070",
-          "nome": "PLENO II",
+          "nome": "ATENDEMED PLENO II",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Municipal",
@@ -136,7 +136,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "pleno-i",
           "codigo": "456330071",
-          "nome": "PLENO I",
+          "nome": "ATENDEMED PLENO I",
           "prestadora": "INTERMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Municipal",
@@ -147,7 +147,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "pleno-ii",
           "codigo": "456331070",
-          "nome": "PLENO II",
+          "nome": "ATENDEMED PLENO II",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Municipal",
@@ -186,7 +186,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "diamante",
           "codigo": "489024218",
-          "nome": "DIAMANTE COLETIVO POR ADESÃO",
+          "nome": "DIAMANTE",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Grupo de Municípios",
@@ -197,7 +197,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "prata",
           "codigo": "488843210",
-          "nome": "PRATA COLETIVO POR ADESÃO",
+          "nome": "PRATA",
           "prestadora": "INTERMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Grupo de Municípios",
@@ -236,7 +236,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "diamante",
           "codigo": "489024218",
-          "nome": "DIAMANTE COLETIVO POR ADESÃO",
+          "nome": "DIAMANTE",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Grupo de Municípios",
@@ -247,7 +247,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "prata",
           "codigo": "488843210",
-          "nome": "PRATA COLETIVO POR ADESÃO",
+          "nome": "PRATA",
           "prestadora": "INTERMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Grupo de Municípios",
@@ -286,7 +286,7 @@ window.RESOLVE_DADOS = {
         {
           "id": "diamante",
           "codigo": "489024218",
-          "nome": "DIAMANTE COLETIVO POR ADESÃO",
+          "nome": "DIAMANTE",
           "prestadora": "INTERMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Grupo de Municípios",
@@ -1262,7 +1262,8 @@ window.RESOLVE_DADOS = {
           "prestadora": "UNIMED",
           "acomodacao": "Enfermaria (ENF)",
           "abrangencia": "Grupo de Municípios",
-          "coparticipacao": false,
+          "coparticipacao": true,
+          "percentualCoparticipacao": 30,
           "demonstrativo": false,
           "restricaoMovimentacaoOrigem": false
         },
@@ -1273,7 +1274,8 @@ window.RESOLVE_DADOS = {
           "prestadora": "UNIMED",
           "acomodacao": "Apartamento (APT)",
           "abrangencia": "Grupo de Municípios",
-          "coparticipacao": false,
+          "coparticipacao": true,
+          "percentualCoparticipacao": 30,
           "demonstrativo": false,
           "restricaoMovimentacaoOrigem": false
         },
@@ -1385,6 +1387,8 @@ window.RESOLVE_DADOS.formatarCoparticipacao = (contrato, plano) => {
   if (!plano) return '—';
   if (plano.coparticipacao === null) return 'A cadastrar';
   if (plano.coparticipacao !== true) return 'Não possui';
-  const percentual = window.RESOLVE_DADOS.percentuaisCoparticipacao[contrato?.id];
+  const percentual = Number.isFinite(plano.percentualCoparticipacao)
+    ? plano.percentualCoparticipacao
+    : window.RESOLVE_DADOS.percentuaisCoparticipacao[contrato?.id];
   return percentual ? `Possui ${percentual}%` : 'Possui';
 };
